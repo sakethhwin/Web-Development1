@@ -1,0 +1,113 @@
+body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            text-align: center;
+        }
+
+        /* Navigation Menu */
+        nav {
+            background-color: #333;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        /* Content Section */
+        .container {
+            padding: 20px;
+        }
+
+        img {
+            width: 300px;
+            margin-top: 15px;
+            border-radius: 10px;
+        }
+
+        /* Form Styling */
+        form {
+            margin-top: 20px;
+        }
+
+        input {
+            padding: 10px;
+            width: 200px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: green;
+            color: white;
+            border: none;
+            margin-top: 10px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: darkgreen;
+        }
+
+
+    /* Basic styling */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      text-align: center;
+    }
+
+    /* Image Gallery */
+    .gallery {
+      display: flex;
+      gap: 15px;
+      justify-content: center;
+      margin-bottom: 40px;
+    }
+
+    .gallery img {
+      width: 180px;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    .gallery img:active {
+      transform: scale(2); /* Enlarges when clicked */
+    }
+
+    /* Slideshow */
+    .slideshow {
+      position: relative;
+      width: 400px;
+      height: 250px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+
+    .slideshow img {
+      position: static;
+      width: 150%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      animation: slide 12s infinite;
+    }
+   
+    .slideshow img:nth-child(1) { animation-delay: 0s; }
+    .slideshow img:nth-child(2) { animation-delay: 4s; }
+    .slideshow img:nth-child(3) { animation-delay: 8s; }
+
+    @keyframes slide {
+      0% { opacity: 0; }
+      10% { opacity: 1; }
+      30% { opacity: 1; }
+      40% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+  

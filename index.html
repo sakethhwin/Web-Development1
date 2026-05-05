@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Cognifyz Webpage</title>
+    <link rel="stylesheet" type="text/css" href="style.css"></link>
+    <script src="style.js"></script>
+    <script>
+     let now = new Date();
+     let hour = now.getHours(); // returns 0–23
+ 
+      if (hour < 12) {
+         alert("Good Morning!");
+         } else if (hour < 18) {
+         alert("Good Afternoon!");
+         } else {
+         alert("Good Evening!");
+        }
+     </script>
+   </head>
+ <body>
+    <!-- Navigation Menu -->
+    <nav>
+        <a href="introduction.html">Introduction</a>
+        <a href="action.html">Action</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+   
+    <!-- Main Content -->
+    <div class="container">
+        <h1>Welcome to Cognifyz Internship</h1>
+        <p>This is a simple webpage using HTML,CSS and JavaScript.</p>
+        <img src="https://via.placeholder.com/300" alt="Sample Image">
+    </div>
+     <!-- Form -->
+     <form>
+            <h3>Enter Your Name</h3>
+            <input type="text" placeholder="Your Name">
+            <button id="colorBtn">Click Me!</button>
+     </form> 
+        <!-- calculator addition -->
+     <div id="calculator">
+            <h3>Calculator</h3>
+            <input type="number" id="num1" placeholder="First Number">
+            <input type="number" id="num2" placeholder="Second Number">
+            <br>
+            <button onclick="addNumbers()">Add</button>
+            <p id="result"></p>
+      </div>
+        <!-- Image Gallery -->
+        <h1>Image Gallery</h1>
+         <div class="gallery">
+               <img src="https://placementdrive.in/wp-content/uploads/2024/08/Cognizant-nnn.jpg" alt="Image 1">
+               <img src="https://cornersteelsystems.com/wp-content/uploads/2024/12/reception-areas-05-scaled.jpg" alt="Image 2">
+                <img src="https://tse2.mm.bing.net/th/id/OIP.Nyc8rahQDbGwyMLttn4sPwHaEK?r=0&pid=ImgDet&w=474&h=266&rs=1&o=7&rm=3" alt="Image 3">
+          </div>
+        <!-- Image Slideshow -->
+        <h1>Image Slideshow</h1>
+          <div class="slideshow">
+             <img src="https://placementdrive.in/wp-content/uploads/2024/08/Cognizant-nnn.jpg" alt="Slide 1">
+             <img src="https://cornersteelsystems.com/wp-content/uploads/2024/12/reception-areas-05-scaled.jpg" alt="Slide 2">
+             <img src="https://tse2.mm.bing.net/th/id/OIP.Nyc8rahQDbGwyMLttn4sPwHaEK?r=0&pid=ImgDet&w=474&h=266&rs=1&o=7&rm=3" alt="Slide 3">
+          </div>
+ </body>
+</html>
